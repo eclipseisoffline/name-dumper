@@ -1,7 +1,7 @@
 # name-dumper
 
 [![Discord Badge](https://img.shields.io/badge/chat-discord-%235865f2)](https://discord.gg/CNNkyWRkqm)
-[![Github Badge](https://img.shields.io/badge/github-name-dumper-white?logo=github)](https://github.com/eclipseisoffline/name-dumper)
+[![Github Badge](https://img.shields.io/badge/github-name--dumper-white?logo=github)](https://github.com/eclipseisoffline/name-dumper)
 ![GitHub License](https://img.shields.io/github/license/eclipseisoffline/name-dumper)
 ![Available for Fabric](https://img.shields.io/badge/available_for-fabric-_?color=%23dbd0b4)
 
